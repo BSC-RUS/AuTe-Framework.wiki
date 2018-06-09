@@ -1,4 +1,4 @@
-# Общая картина работы ПО в среде CI/CD:
+### Общая картина работы ПО в среде CI/CD:
 ![architecture](https://github.com/BSC-RUS/AuTe-Framework/blob/master/blob/AuTeF-architecture.png?raw=true)
 
 **Jenkins + Wiremock + GIT + Spring Boot**
