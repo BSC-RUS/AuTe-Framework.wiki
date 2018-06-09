@@ -1,3 +1,5 @@
+[Руководство пользователя](https://github.com/BSC-RUS/AuTe-Framework/blob/master/blob/BSCRUS%20-%20AuTe%20Framework_UserGuide%20-%20(09%2006%202018)%20-%20RU.pdf)
+
 ### Общая картина работы ПО в среде CI/CD:
 ![architecture](https://github.com/BSC-RUS/AuTe-Framework/blob/master/blob/AuTeF-architecture.png?raw=true)
 
@@ -9,5 +11,3 @@
 * Возможность настроить целевое (тестируемое) окружение
 * Простой и понятный UI для работы с тестами и заглушками
 * Поиск по существующим тестам
-
-[Руководство пользователя](https://github.com/BSC-RUS/AuTe-Framework/blob/master/blob/BSCRUS%20-%20AuTe%20Framework_UserGuide%20-%20(09%2006%202018)%20-%20RU.pdf)
