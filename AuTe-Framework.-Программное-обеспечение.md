@@ -9,5 +9,3 @@
 * базовые знания GIT
 * базовые понимания принципов CI
 * базовые понимания интеграционных принципов
-
-![](http://intra.b-s-c.ru/wiki/download/attachments/69173531/dpl.png?version=1&modificationDate=1523201503000)
