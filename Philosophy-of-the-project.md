@@ -1,4 +1,4 @@
-**Here we'll describe the main idea of AuTe Framework**
+**Here we'll describe the main idea of AuTe-Framework**
 
 # The problems we solve using AuTe Framework are:
 * to reduce costs of the regression testing
